@@ -1,0 +1,8 @@
+api
+rest
+rest/user/login
+rest/products/search
+api/Users
+metrics
+ftp
+admin
